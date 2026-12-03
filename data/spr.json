@@ -1,21 +1,17 @@
 {
-  "period": "2026-11-20",
-  "barrels_thousand": 273465,
+  "period": "2026-11-27",
+  "barrels_thousand": 270458,
   "capacity_thousand": 727000,
-  "percent": 37.62,
-  "consumption_thousand_bpd": 21239,
-  "days_of_consumption": 12.9,
-  "change_thousand": -2896,
+  "percent": 37.2,
+  "consumption_thousand_bpd": 21372,
+  "days_of_consumption": 12.7,
+  "change_thousand": -3007,
   "units": "thousand barrels",
   "series": "WCSSTUS1",
   "source": "EIA",
   "cadence": "weekly",
-  "updated": "2026-11-28T00:24:12.320Z",
+  "updated": "2026-12-03T18:41:02.462Z",
   "history": [
-    {
-      "period": "2025-10-03",
-      "value": 406985
-    },
     {
       "period": "2025-10-10",
       "value": 407745
@@ -251,6 +247,10 @@
     {
       "period": "2026-11-20",
       "value": 273465
+    },
+    {
+      "period": "2026-11-27",
+      "value": 270458
     }
   ]
 }
